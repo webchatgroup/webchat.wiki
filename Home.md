@@ -1,9 +1,9 @@
 # This system is used for internal group
 
 The system includes 3 applications as shown below
-* Wechat client
-* Backend Application
-* Web Application
+* Wechat client 
+* Backend Application (Java, Spring, Mysql, Tomcat)
+* Web Application (Spring MVC, bootstrap, AngularJS2.x, Typescripts, Webpack, Yarn)
 
 
 ## Wechat client
@@ -43,22 +43,22 @@ statics - subscriber, suggestion number, daily activities(Administrator)<br>
 # Data definition
 
 ## Suggestion
-create timestamp
-message
-status (new/approved/denied/replied)
-reply message
-reply timestamp
+create timestamp<br>
+message<br>
+status (new/approved/denied/replied)<br>
+reply message<br>
+reply timestamp<br>
 
-## Web User
-user id
-user name
-passcode
-last logon time
-role
+## WebUser
+user id<br>
+user name<br>
+passcode<br>
+last logon time<br>
+role<br>
 
 ## Statistics
-day
-new suggestion count
-activity count
+day<br>
+new suggestion count<br>
+activity count<br>
 
 
