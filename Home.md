@@ -26,7 +26,7 @@ process user event (message, subscribe/unsubscribe, active)<br>
 generate weekly report<br>
 
 ## Web Application
-## Role:
+### Role:
 Manager<br>
 Administrator<br>
 Regular User?<br>
@@ -37,4 +37,28 @@ logoff(All roles)<br>
 show suggestion list(Manager)<br>
 approve suggestion(Manager)<br>
 reply suggestion(Manager)<br>
-statics(Administrator)<br>
+statics - subscriber, suggestion number, daily activities(Administrator)<br>
+
+
+# Data definition
+
+## Suggestion
+create timestamp
+message
+status (new/approved/denied/replied)
+reply message
+reply timestamp
+
+## Web User
+user id
+user name
+passcode
+last logon time
+role
+
+## Statistics
+day
+new suggestion count
+activity count
+
+
