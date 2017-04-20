@@ -2,8 +2,8 @@
 
 The system includes 3 applications as shown below
 * Wechat client 
-* Backend Application (Java, Spring, Mysql, Tomcat, Spring MVC)
-* Frontend Application (bootstrap, AngularJS2.x, Typescripts, Webpack, Yarn)
+* Backend Application (Java, Spring, Mysql, Tomcat, Spring MVC)<br>Jack, Phoenix, David, Paul
+* Frontend Application (bootstrap, AngularJS2.x, Typescripts, Webpack, Yarn)<br>Cael, Ian, David, Phoenix
 
 
 ## Wechat client
